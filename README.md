@@ -7,6 +7,8 @@ Selecting the right crop for a field is crucial for maximizing yield. Soil prope
 In this project, we use **machine learning** to identify the **single soil feature that has the strongest predictive power** for classifying crop types. The goal is to help farmers prioritize which soil metric to measure when time or budget is limited.
 
 ---
+![Farmer](farmer_in_a_field.jpg)
+---
 
 ## 🧠 Problem Statement
 
